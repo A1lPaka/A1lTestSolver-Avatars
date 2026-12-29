@@ -1,5 +1,5 @@
 # Авторы
 
-- Персонажи Clippy, Merlin и Rover, их рисунки и фоны из Windows и Office принадлежат Microsoft. Этот набор с Microsoft не связан.
-- Кадры взяты из проекта [clippy.js](https://github.com/clippyjs/clippy.js).
-- Для A1lTestSolver изменены цвета скрепки, добавлены тени Мерлина, промежуточные кадры поворота головы пса и подобраны движения. Это сделали вместе A1lPaka (замысел, выбор движений и вида) и Claude (обработка кадров и сборка).
+- **Персонажи, рисунки и фоны:** Microsoft (Office и Windows). Этот набор с Microsoft не связан.
+- **Откуда кадры:** проект [clippy.js](https://github.com/clippyjs/clippy.js).
+- **Реализация:** A1lPaka и Claude.
